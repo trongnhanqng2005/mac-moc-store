@@ -1,0 +1,21 @@
+# Local dependencies and environments
+node_modules/
+.venv/
+__pycache__/
+
+# Local app configuration and build output
+.env
+.env.*
+!.env.example
+!.env.*.example
+/frontend/dist/
+
+# Agent and browser runtime, plus current and legacy test output
+/AGENTS.md
+/.opencode/
+/opencode.json
+/.artifacts/
+/.opencode/context-mode-data/
+/.playwright-browsers/
+/playwright-report/
+/test-results/

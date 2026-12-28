@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  },
+  "scripts": {
+    "test:e2e": "node --env-file=tests/playwright.env ./node_modules/@playwright/test/cli.js test",
+    "test:e2e:install": "node --env-file=tests/playwright.env ./node_modules/@playwright/test/cli.js install chromium"
+  }
+}
